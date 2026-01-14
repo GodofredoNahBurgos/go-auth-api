@@ -1,0 +1,33 @@
+# ---- Go build ----
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# ---- Go test ----
+*.test
+*.out
+
+# ---- Go modules cache (never commit) ----
+/vendor/
+
+# ---- SQLite ----
+*.db
+*.db-shm
+*.db-wal
+
+# ---- Environment variables ----
+.env
+
+# ---- VSCode ----
+.vscode/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs ----
+*.log
